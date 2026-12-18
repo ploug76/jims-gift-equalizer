@@ -1,4 +1,4 @@
-const CACHE = 'jge-pwa-v2';
+const CACHE = 'jge-pwa-v3';
 const SHELL = [
   './',
   './index.html',
